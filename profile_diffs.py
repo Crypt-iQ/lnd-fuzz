@@ -52,7 +52,7 @@ def find_newly_hit_blocks(first_profile_path, second_profile_path, output_path):
         print(f"Newly hit blocks have been extracted and saved to: {output_path}")
 
     except Exception as e:
-        print(f"An error occurred: {e}")
+        sys.exit(f"An error occurred: {e}")
 
 def main(file1_path, file2_path, output_path):
     find_newly_hit_blocks(file1_path, file2_path, output_path)
